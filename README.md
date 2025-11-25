@@ -33,7 +33,7 @@ O sistema possui um menu interativo com 3 funções principais:
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/lucas-marchi/DesafioFinanceiro.git](https://github.com/lucas-marchi/DesafioFinanceiro.git)
+    git clone https://github.com/lucas-marchi/DesafioFinanceiro.git
     ```
 
 2.  **Abra o projeto** na sua IDE de preferência.
